@@ -4,6 +4,7 @@ import Home from './components/Home'
 import Dashboard from './components/Dashboard'
 import About from './components/About'
 import Navbar from './components/Navbar'
+import Profile from './components/Profile'
 
 function App() {
   let router = createBrowserRouter([
@@ -29,6 +30,14 @@ function App() {
       <div>
         <Navbar />
         <About />
+      </div>
+    },
+    {
+      path: '/profile/:id',
+      element: 
+      <div>
+        <Navbar />
+        <Profile />
       </div>
     }
   ])
