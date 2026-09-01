@@ -14,7 +14,7 @@ function Navbar() {
                 <NavLink to = "/about" className={({ isActive }) => isActive ? "active" : ""}>About</NavLink>
             </li>
             <li>
-                <NavLink to = "/profile/1" className={({ isActive }) => isActive ? "active" : ""}>About</NavLink>
+                <NavLink to = "/profile/1" className={({ isActive }) => isActive ? "active" : ""}>Profile</NavLink>
             </li>
         </ul>
     </>)
